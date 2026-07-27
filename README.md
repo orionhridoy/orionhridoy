@@ -126,7 +126,7 @@ A powerful all-in-one SSH client designed for developers and system administrato
 
 **Modern Windows & Android Productivity Platform**
 
-A powerful productivity suite for Windows and Android.
+An all-in-one productivity suite for file conversion, automation, networking, remote access and system maintenance.
 
 ### ✨ Features
 
@@ -136,7 +136,6 @@ A powerful productivity suite for Windows and Android.
 - 📡 LAN file sharing
 - 📦 Installer creation
 - 🧹 Disk cleanup
-- 🗑️ Application management
 - 📱 Android companion
 
 <br/>
