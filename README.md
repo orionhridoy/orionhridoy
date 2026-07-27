@@ -124,19 +124,20 @@ A powerful all-in-one SSH client designed for developers and system administrato
 
 ## 🧰 WinDominate
 
-**Portable Windows Utility Suite**
+**Modern Windows & Android Productivity Platform**
 
-A modern all-in-one productivity toolkit built for Windows users.
+A powerful productivity suite for Windows and Android.
 
-### Features
+### ✨ Features
 
-- 🔄 File converter
-- 🖱️ Auto clicker
-- 🌐 VPN tools
+- 🔄 File conversion
+- 🖱️ Task automation
+- 🛡️ Premium VPN
 - 📡 LAN file sharing
-- 📦 Installer builder
-- 🧹 Disk cleaner
-- 🗑️ App uninstaller
+- 📦 Installer creation
+- 🧹 Disk cleanup
+- 🗑️ Application management
+- 📱 Android companion
 
 <br/>
 
